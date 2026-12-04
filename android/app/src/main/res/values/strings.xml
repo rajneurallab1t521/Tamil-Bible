@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Tamil Bible</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_bible">Bible</string>
+    <string name="nav_settings">Settings</string>
+    <string name="nav_search">Search</string>
+    <string name="nav_library">My Library</string>
+
+    <string name="placeholder_home_title">Home</string>
+    <string name="placeholder_home_subtitle">Daily verse, continue reading, and voice shortcuts will appear here.</string>
+    <string name="placeholder_bible_title">Bible</string>
+    <string name="placeholder_bible_subtitle">Offline Tamil Scripture reader will appear here in Milestone 2.</string>
+    <string name="placeholder_listen_title">Listen</string>
+    <string name="placeholder_listen_subtitle">Natural AI Tamil audio player will appear here in Milestone 4.</string>
+    <string name="placeholder_search_title">Search</string>
+    <string name="placeholder_search_subtitle">Tamil and English reference and keyword search will appear here.</string>
+    <string name="placeholder_library_title">My Library</string>
+    <string name="placeholder_library_subtitle">Bookmarks, highlights, notes, and settings will appear here.</string>
+</resources>

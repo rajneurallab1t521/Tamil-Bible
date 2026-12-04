@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">தமிழ் வேதாகமம்</string>
+    <string name="nav_home">முகப்பு</string>
+    <string name="nav_bible">வேதாகமம்</string>
+    <string name="nav_settings">அமைப்புகள்</string>
+    <string name="nav_search">தேடல்</string>
+    <string name="nav_library">எனது நூலகம்</string>
+
+    <string name="placeholder_home_title">முகப்பு</string>
+    <string name="placeholder_home_subtitle">இன்றைய வசனம், தொடரும் வாசிப்பு மற்றும் குரல் தேடல் இங்கே தோன்றும்.</string>
+    <string name="placeholder_bible_title">வேதாகமம்</string>
+    <string name="placeholder_bible_subtitle">இணையம் இல்லாத தமிழ் வேதாகம வாசிப்பு மைல்ஸ்டோன் 2-இல் சேர்க்கப்படும்.</string>
+    <string name="placeholder_listen_title">கேட்க</string>
+    <string name="placeholder_listen_subtitle">இயற்கையான தமிழ் AI ஒலி வாசிப்பு மைல்ஸ்டோன் 4-இல் சேர்க்கப்படும்.</string>
+    <string name="placeholder_search_title">தேடல்</string>
+    <string name="placeholder_search_subtitle">தமிழ் மற்றும் ஆங்கில வசனக் குறிப்புத் தேடல் இங்கே தோன்றும்.</string>
+    <string name="placeholder_library_title">எனது நூலகம்</string>
+    <string name="placeholder_library_subtitle">புத்தகக்குறிகள், வண்ணக்குறிகள், குறிப்புகள் மற்றும் அமைப்புகள் இங்கே தோன்றும்.</string>
+</resources>
